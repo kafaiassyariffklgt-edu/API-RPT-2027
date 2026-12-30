@@ -1,0 +1,858 @@
+{
+ "subjek": "tauhid",
+ "tahun": 6,
+ "sumber": "2027 RPT TH_6.docx",
+ "minggu": [
+  {
+   "minggu": 1,
+   "tarikh_teks": "4-8 Jan 2027",
+   "tarikh_mula": "2027-01-04",
+   "tajuk": "فركارا سـمعيات",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين سـمعيات",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "حكوم ممفرخاياءي دان تيدق ممفرخاياءي فركارا٢ سـمعيات",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "خونتوه٢ سـمعيات دان دليل",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 2,
+   "tarikh_teks": "11-15 Jan 2027",
+   "tarikh_mula": "2027-01-11",
+   "tajuk": "فركارا سـمعيات",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (فهالا)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (دوسا)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (عالم برزخ)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 3,
+   "tarikh_teks": "18-22 Jan 2027",
+   "tarikh_mula": "2027-01-18",
+   "tajuk": "فركارا سـمعيات",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (محشر)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (شرض)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (نراك)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي هاري تايفوسم (22.1.2027)",
+     "tajuk_kecil": "خوتي هاري تايفوسم (22.1.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 4,
+   "tarikh_teks": "25-29 Jan 2027",
+   "tarikh_mula": "2027-01-25",
+   "tajuk": "فركارا سـمعيات",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (ملائكة)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (جين)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (ميزان)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 5,
+   "tarikh_teks": "1-5 Feb 2027",
+   "tarikh_mula": "2027-02-01",
+   "tajuk": "فركارا سـمعيات",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركارا٢ سـمعيات (صراط)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كسن برايمان دغن سـمعيات",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كسن تيدق برايمان دغن سـمعيات",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي تاهون بارو خينا (5.2.2027)",
+     "tajuk_kecil": "خوتي تاهون بارو خينا (5.2.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 6,
+   "tarikh_teks": "8-12 Feb 2027",
+   "tarikh_mula": "2027-02-08",
+   "tajuk": "خوتي تمبهن تاهون بارو خينا (8-12.2.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي تمبهن تاهون بارو خينا (8-12.2.2027)",
+     "tajuk_kecil": "خوتي تمبهن تاهون بارو خينا (8-12.2.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين معجزة دان دليل معجزة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "توجوان معجزة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "بهاضين معجزة : معجزة حسى دان خونتوه",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 7,
+   "tarikh_teks": "15-19 Feb 2027",
+   "tarikh_mula": "2027-02-15",
+   "tajuk": "معجزة",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين معجزة دان دليل معجزة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "توجوان معجزة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "بهاضين معجزة : معجزة حسى دان خونتوه",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 8,
+   "tarikh_teks": "22-26 Feb 2027",
+   "tarikh_mula": "2027-02-22",
+   "tajuk": "خوتي نزول القرءان (24.2.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي نزول القرءان (24.2.2027)",
+     "tajuk_kecil": "خوتي نزول القرءان (24.2.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "بهاضين معجزة : معجزة معنوي دان خونتوه",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "معجزة نبي نوح دان نبي إبراهيم",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "معجزة نبي صالح دان نبي سليمان",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 9,
+   "tarikh_teks": "1-4 Mac 2027",
+   "tarikh_mula": "2027-03-01",
+   "tajuk": "معجزة",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "معجزة نبي داود دان نبي موسى",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "معجزة نبي عيسى دان نبي محمد",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "تاهوكه اندا - جنيس٢ كمعجزتن القرءان",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 10,
+   "tarikh_teks": "15-19 Mac 2027",
+   "tarikh_mula": "2027-03-15",
+   "tajuk": "إرهاص، كرامة، معونة، استدراج، إهانة، سيحير",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين دان خونتوه٢ إرهاص",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين دان خونتوه٢ كرامة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين دان خونتوه٢ معونة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 11,
+   "tarikh_teks": "22-26 Mac 2027",
+   "tarikh_mula": "2027-03-22",
+   "tajuk": "إرهاص، كرامة، معونة، استدراج، إهانة، سيحير",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين دان خونتوه٢ استدراج",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين دان خونتوه٢ إهانة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين دان خونتوه٢ سيحير دان دليل",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 12,
+   "tarikh_teks": "29 Mac- 2 April 2027",
+   "tarikh_mula": "2027-03-29",
+   "tajuk": "شيريك دان فركارا٢ خرافة",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين شيريك",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "جنيس شيريك",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "شيريك ملالوءي نية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 13,
+   "tarikh_teks": "5-9 April 2027",
+   "tarikh_mula": "2027-04-05",
+   "tajuk": "شيريك دان فركارا٢ خرافة",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "شيريك ملالوءي فرخاكفن",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "شيريك ملالوءي فربواتن",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فغرتين خرافة دان خونتوه٢ خرافة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 14,
+   "tarikh_teks": "12-16 April 2027",
+   "tarikh_mula": "2027-04-12",
+   "tajuk": "شيريك دان فركارا٢ خرافة",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "حكوم دان دليل خرافة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كسن ممفرخاياءي فركارا خرافة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "خارا مغاتسي دان مغهافوسكن خرافة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 15,
+   "tarikh_teks": "19-23 April 2027",
+   "tarikh_mula": "2027-04-19",
+   "tajuk": "الأسماء الحسنى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "الحق، الوكيل، المتين",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "الولي، الحميد، المحصى، المبدىء",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "المعيد، المحي، المميت، الحي",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 16,
+   "tarikh_teks": "26-30 April 2027",
+   "tarikh_mula": "2027-04-26",
+   "tajuk": "الأسماء الحسنى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "القيوم، الواجد، الماجد، الواحد",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "الصمد، القادر، المقتدر، المقدم",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "المؤخر، الأول، الأخير، الظاهر",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 17,
+   "tarikh_teks": "3-7 Mei 2027",
+   "tarikh_mula": "2027-05-03",
+   "tajuk": "الأسماء الحسنى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "الباطن، الوالي، المتعالي، البر",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "التواب، المنتقم، العفو،الرءوف",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "مالك الملك، ذوالجلال والإكرام، المقسط",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 18,
+   "tarikh_teks": "10-14 Mei 2027",
+   "tarikh_mula": "2027-05-10",
+   "tajuk": "اوجين فرتغهن سيسي اكادميك",
+   "sesi": [
+    {
+     "minit": "اوجين فرتغهن سيسي اكادميك",
+     "tajuk_kecil": "اوجين فرتغهن سيسي اكادميك",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 19,
+   "tarikh_teks": "17-21 Mei 2027",
+   "tarikh_mula": "2027-05-17",
+   "tajuk": "خوتي عيدالاضحى (17-19.5.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي عيدالاضحى (17-19.5.2027)",
+     "tajuk_kecil": "خوتي عيدالاضحى (17-19.5.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي هاري ويسك (20-21.5.2027)",
+     "tajuk_kecil": "خوتي هاري ويسك (20-21.5.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "الجامع، الغنى، المغنى، المانع",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "الضار، النافع، النور، الهادي",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "البديع، الباقي، الوارث، الرشيد، الصبور",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 20,
+   "tarikh_teks": "7-11 Jun 2027",
+   "tarikh_mula": "2027-06-07",
+   "tajuk": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+     "tajuk_kecil": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / برايـمان كفد قضاء دان قدر",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / برايـمان كفد قضاء دان قدر",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / هوبوغن دعاء دغن قضاء دان قدر",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 21,
+   "tarikh_teks": "14-18 Jun 2027",
+   "tarikh_mula": "2027-06-14",
+   "tajuk": "اولغ كاجي فلاجرن توحيد تاهون 5",
+   "sesi": [
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / هوبوغن دعاء دغن قضاء دان قدر",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / الأسماء الحسنى ) الرحمن - اللطيف (",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / الأسماء الحسنى ) اللطيف – الودود(",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 22,
+   "tarikh_teks": "21-25 Jun 2027",
+   "tarikh_mula": "2027-06-21",
+   "tajuk": "اولغ كاجي فلاجرن توحيد تاهون 6",
+   "sesi": [
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / معجزة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / إرهاص، كرامة، معونة، استدراج، إهانة، سيحير",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / إرهاص، كرامة، معونة، استدراج، إهانة، سيحير",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 23,
+   "tarikh_teks": "28 Jun- 2 Julai 2027",
+   "tarikh_mula": "2027-06-28",
+   "tajuk": "اولغ كاجي فلاجرن توحيد تاهون 6",
+   "sesi": [
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / شيريك دان فركارا٢ خرافة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / الأسماء الحسنى )الحق -الظاهر(",
+     "kurikulum": ""
+    },
+    {
+     "minit": "3 30",
+     "tajuk_kecil": "30 / الأسماء الحسنى ) الباطن - الصبور (",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 24,
+   "tarikh_teks": "5-9 Julai 2027",
+   "tarikh_mula": "2027-07-05",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 25,
+   "tarikh_teks": "12-16 Julai 2027",
+   "tarikh_mula": "2027-07-12",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 26,
+   "tarikh_teks": "19-23 Julai 2027",
+   "tarikh_mula": "2027-07-19",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 27,
+   "tarikh_teks": "26-30 Julai 2027",
+   "tarikh_mula": "2027-07-26",
+   "tajuk": "ضرق ضمفور في. ايس. أر. أي. سيري 1",
+   "sesi": [
+    {
+     "minit": "ضرق ضمفور في. ايس. أر. أي. سيري 1",
+     "tajuk_kecil": "ضرق ضمفور في. ايس. أر. أي. سيري 1",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 28,
+   "tarikh_teks": "2-6 Ogos 2027",
+   "tarikh_mula": "2027-08-02",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 29,
+   "tarikh_teks": "9-13 Ogos 2027",
+   "tarikh_mula": "2027-08-09",
+   "tajuk": "فرخوباءن في. ايس. أر. أي.",
+   "sesi": [
+    {
+     "minit": "فرخوباءن في. ايس. أر. أي.",
+     "tajuk_kecil": "فرخوباءن في. ايس. أر. أي.",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 30,
+   "tarikh_teks": "16-20 Ogos 2027",
+   "tarikh_mula": "2027-08-16",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 31,
+   "tarikh_teks": "23-27 Ogos 2027",
+   "tarikh_mula": "2027-08-23",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 32,
+   "tarikh_teks": "6-10 Sept 2027",
+   "tarikh_mula": "2027-09-06",
+   "tajuk": "ضرق ضمفور في. ايس. أر. أي. سيري 2",
+   "sesi": [
+    {
+     "minit": "ضرق ضمفور في. ايس. أر. أي. سيري 2",
+     "tajuk_kecil": "ضرق ضمفور في. ايس. أر. أي. سيري 2",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 33,
+   "tarikh_teks": "13-17 Sept 2027",
+   "tarikh_mula": "2027-09-13",
+   "tajuk": "خوتي هاري ماليسيا (16.9.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي هاري ماليسيا (16.9.2027)",
+     "tajuk_kecil": "خوتي هاري ماليسيا (16.9.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "فلاجرن توحيد تاهون 5/6",
+     "tajuk_kecil": "فلاجرن توحيد تاهون 5/6",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 34,
+   "tarikh_teks": "20-24 Sept 2027",
+   "tarikh_mula": "2027-09-20",
+   "tajuk": "ففريقساءن في. إيس. أر. أي",
+   "sesi": [
+    {
+     "minit": "ففريقساءن في. إيس. أر. أي",
+     "tajuk_kecil": "ففريقساءن في. إيس. أر. أي",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 35,
+   "tarikh_teks": "27 Sept- 1 Oktober 2027",
+   "tarikh_mula": "2027-09-27",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** فركارا٢ سـمعيات ** معجزة ** إرهاص ، كرامة",
+     "tajuk_kecil": "** فركارا٢ سـمعيات ** معجزة ** إرهاص ، كرامة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 36,
+   "tarikh_teks": "4-8 Oktober 2027",
+   "tarikh_mula": "2027-10-04",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** معونة ، أستدراج ** إهانة ، سيحير ** شيريك دان فركارا٢ خرافة",
+     "tajuk_kecil": "** معونة ، أستدراج ** إهانة ، سيحير ** شيريك دان فركارا٢ خرافة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 37,
+   "tarikh_teks": "11-15 Oktober 2027",
+   "tarikh_mula": "2027-10-11",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** الأسـماء الـحسنى",
+     "tajuk_kecil": "** الأسـماء الـحسنى",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 38,
+   "tarikh_teks": "18-22 Oktober 2027",
+   "tarikh_mula": "2027-10-18",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** حج دان عمرة",
+     "tajuk_kecil": "** حج دان عمرة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 39,
+   "tarikh_teks": "25-29 Oktober 2027",
+   "tarikh_mula": "2027-10-25",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** سـمبليهن ** قربان ** عقيقة",
+     "tajuk_kecil": "** سـمبليهن ** قربان ** عقيقة",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي ديفاؤالي (27-29.10.2027)",
+     "tajuk_kecil": "خوتي ديفاؤالي (27-29.10.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 40,
+   "tarikh_teks": "1-5 November 2027",
+   "tarikh_mula": "2027-11-01",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** معاملات يغ دحلالكن دالـم إسلام",
+     "tajuk_kecil": "** معاملات يغ دحلالكن دالـم إسلام",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 41,
+   "tarikh_teks": "8-12 November 2027",
+   "tarikh_mula": "2027-11-08",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** معاملات يغ دحرامكن دالـم إسلام",
+     "tajuk_kecil": "** معاملات يغ دحرامكن دالـم إسلام",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 42,
+   "tarikh_teks": "15-19 November 2027",
+   "tarikh_mula": "2027-11-15",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** مناكحات ** فرائض",
+     "tajuk_kecil": "** مناكحات ** فرائض",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 43,
+   "tarikh_teks": "22-26 November 2027",
+   "tarikh_mula": "2027-11-22",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** جنايات ** ادب منزيارهي جنازة دان قبور",
+     "tajuk_kecil": "** جنايات ** ادب منزيارهي جنازة دان قبور",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 44,
+   "tarikh_teks": "29 Nov- 3Dis 2027",
+   "tarikh_mula": "2027-11-29",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** صيفت٢ مـحمودة : توكل، مـحبة، رضا دان ذكرالـموت ** صيفت٢ مذمومة : حب الدنيا ، تكبور، عجوب دان رياء",
+     "tajuk_kecil": "** صيفت٢ مـحمودة : توكل، مـحبة، رضا دان ذكرالـموت ** صيفت٢ مذمومة : حب الدنيا ، تكبور، عجوب دان رياء",
+     "kurikulum": ""
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "teks": "خوتي فغضل فرتام (5 -14 Mac 2027)"
+  },
+  {
+   "teks": "خوتي فرتغهن تاهون (22 Mei- 6 Jun 2027)"
+  },
+  {
+   "teks": "خوتي فغضل كدوا (28 Ogos- 5 Sept 2027)"
+  },
+  {
+   "teks": "خوتي إخير فرسكولهن (4 -31 Disember 2027)"
+  }
+ ]
+}
