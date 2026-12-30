@@ -1,0 +1,467 @@
+{
+ "tahun_akademik": 2027,
+ "rpt": [
+  {
+   "subjek": "quran",
+   "tahun": 1,
+   "fail": "quran/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "quran",
+   "tahun": 2,
+   "fail": "quran/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "quran",
+   "tahun": 3,
+   "fail": "quran/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "quran",
+   "tahun": 4,
+   "fail": "quran/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "quran",
+   "tahun": 5,
+   "fail": "quran/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "quran",
+   "tahun": 6,
+   "fail": "quran/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "hafazan",
+   "tahun": 1,
+   "fail": "hafazan/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "hafazan",
+   "tahun": 2,
+   "fail": "hafazan/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "hafazan",
+   "tahun": 3,
+   "fail": "hafazan/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "hafazan",
+   "tahun": 4,
+   "fail": "hafazan/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "hafazan",
+   "tahun": 5,
+   "fail": "hafazan/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "hafazan",
+   "tahun": 6,
+   "fail": "hafazan/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "tajwid",
+   "tahun": 1,
+   "fail": "tajwid/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "tajwid",
+   "tahun": 2,
+   "fail": "tajwid/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "tajwid",
+   "tahun": 3,
+   "fail": "tajwid/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "tajwid",
+   "tahun": 4,
+   "fail": "tajwid/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "tajwid",
+   "tahun": 5,
+   "fail": "tajwid/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "tajwid",
+   "tahun": 6,
+   "fail": "tajwid/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "tauhid",
+   "tahun": 1,
+   "fail": "tauhid/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "tauhid",
+   "tahun": 2,
+   "fail": "tauhid/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "tauhid",
+   "tahun": 3,
+   "fail": "tauhid/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "tauhid",
+   "tahun": 4,
+   "fail": "tauhid/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "tauhid",
+   "tahun": 5,
+   "fail": "tauhid/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "tauhid",
+   "tahun": 6,
+   "fail": "tauhid/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "feqah",
+   "tahun": 1,
+   "fail": "feqah/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "feqah",
+   "tahun": 2,
+   "fail": "feqah/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "feqah",
+   "tahun": 3,
+   "fail": "feqah/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "feqah",
+   "tahun": 4,
+   "fail": "feqah/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "feqah",
+   "tahun": 5,
+   "fail": "feqah/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "feqah",
+   "tahun": 6,
+   "fail": "feqah/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "sirah",
+   "tahun": 1,
+   "fail": "sirah/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "sirah",
+   "tahun": 2,
+   "fail": "sirah/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "sirah",
+   "tahun": 3,
+   "fail": "sirah/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "sirah",
+   "tahun": 4,
+   "fail": "sirah/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "sirah",
+   "tahun": 5,
+   "fail": "sirah/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "sirah",
+   "tahun": 6,
+   "fail": "sirah/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "akhlak",
+   "tahun": 1,
+   "fail": "akhlak/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "akhlak",
+   "tahun": 2,
+   "fail": "akhlak/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "akhlak",
+   "tahun": 3,
+   "fail": "akhlak/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "akhlak",
+   "tahun": 4,
+   "fail": "akhlak/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "akhlak",
+   "tahun": 5,
+   "fail": "akhlak/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "akhlak",
+   "tahun": 6,
+   "fail": "akhlak/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "bahasa-arab",
+   "tahun": 1,
+   "fail": "bahasa-arab/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "bahasa-arab",
+   "tahun": 2,
+   "fail": "bahasa-arab/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "bahasa-arab",
+   "tahun": 3,
+   "fail": "bahasa-arab/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "bahasa-arab",
+   "tahun": 4,
+   "fail": "bahasa-arab/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "bahasa-arab",
+   "tahun": 5,
+   "fail": "bahasa-arab/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "bahasa-arab",
+   "tahun": 6,
+   "fail": "bahasa-arab/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "jawi",
+   "tahun": 1,
+   "fail": "jawi/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "jawi",
+   "tahun": 2,
+   "fail": "jawi/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "jawi",
+   "tahun": 3,
+   "fail": "jawi/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "jawi",
+   "tahun": 4,
+   "fail": "jawi/tahun-4.json",
+   "bil_minggu": 41,
+   "status": "ada"
+  },
+  {
+   "subjek": "jawi",
+   "tahun": 5,
+   "fail": "jawi/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "jawi",
+   "tahun": 6,
+   "fail": "jawi/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "khat",
+   "tahun": 1,
+   "fail": "khat/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "khat",
+   "tahun": 2,
+   "fail": "khat/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "khat",
+   "tahun": 3,
+   "fail": "khat/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "khat",
+   "tahun": 4,
+   "fail": "khat/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "khat",
+   "tahun": 5,
+   "fail": "khat/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "khat",
+   "tahun": 6,
+   "fail": "khat/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "imlak",
+   "tahun": 1,
+   "fail": "imlak/tahun-1.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "imlak",
+   "tahun": 2,
+   "fail": "imlak/tahun-2.json",
+   "bil_minggu": 44,
+   "status": "belum_diisi"
+  },
+  {
+   "subjek": "imlak",
+   "tahun": 3,
+   "fail": "imlak/tahun-3.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "imlak",
+   "tahun": 4,
+   "fail": "imlak/tahun-4.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "imlak",
+   "tahun": 5,
+   "fail": "imlak/tahun-5.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  },
+  {
+   "subjek": "imlak",
+   "tahun": 6,
+   "fail": "imlak/tahun-6.json",
+   "bil_minggu": 44,
+   "status": "ada"
+  }
+ ]
+}
