@@ -1,0 +1,989 @@
+{
+ "subjek": "hafazan",
+ "tahun": 3,
+ "sumber": "RPT HAFAZAN TAHUN 3.docx",
+ "minggu": [
+  {
+   "minggu": 1,
+   "tarikh_teks": "4-8 Jan 2027",
+   "tarikh_mula": "2027-01-04",
+   "tajuk": "سورة القدر",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 3",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 2,
+   "tarikh_teks": "11-15 Jan 2027",
+   "tarikh_mula": "2027-01-11",
+   "tajuk": "سورة القدر",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 4",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 5",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 5 - 1",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 3,
+   "tarikh_teks": "18-22 Jan 2027",
+   "tarikh_mula": "2027-01-18",
+   "tajuk": "سورة العلق",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1-2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 3-4",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 5",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي هاري تايفوسم (22.1.2027)",
+     "tajuk_kecil": "خوتي هاري تايفوسم (22.1.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 4,
+   "tarikh_teks": "25-29 Jan 2027",
+   "tarikh_mula": "2027-01-25",
+   "tajuk": "سورة العلق",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "6 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "7 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "8 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 5,
+   "tarikh_teks": "1-5 Feb 2027",
+   "tarikh_mula": "2027-02-01",
+   "tajuk": "سورة العلق",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "9 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "11 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي تاهون بارو خينا (5.2.2027)",
+     "tajuk_kecil": "خوتي تاهون بارو خينا (5.2.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 6,
+   "tarikh_teks": "8-12 Feb 2027",
+   "tarikh_mula": "2027-02-08",
+   "tajuk": "خوتي تمبهن تاهون بارو خينا (8-12.2.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي تمبهن تاهون بارو خينا (8-12.2.2027)",
+     "tajuk_kecil": "خوتي تمبهن تاهون بارو خينا (8-12.2.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "12 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "13 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "14-15 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 7,
+   "tarikh_teks": "15-19 Feb 2027",
+   "tarikh_mula": "2027-02-15",
+   "tajuk": "سورة العلق",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "16-17 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "18-19 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-5 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 8,
+   "tarikh_teks": "22-26 Feb 2027",
+   "tarikh_mula": "2027-02-22",
+   "tajuk": "خوتي نزول القرءان (24.2.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي نزول القرءان (24.2.2027)",
+     "tajuk_kecil": "خوتي نزول القرءان (24.2.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-15 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-19 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 9,
+   "tarikh_teks": "1-4 Mac 2027",
+   "tarikh_mula": "2027-03-01",
+   "tajuk": "سورة التين",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1 - 2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 3 - 4",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "5 - 6 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 10,
+   "tarikh_teks": "15-19 Mac 2027",
+   "tarikh_mula": "2027-03-15",
+   "tajuk": "سورة التين",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "7 - 8 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1 - 4 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1 - 8",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 11,
+   "tarikh_teks": "22-26 Mac 2027",
+   "tarikh_mula": "2027-03-22",
+   "tajuk": "سورة الشرح",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1-2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 3",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "4 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 12,
+   "tarikh_teks": "29 Mac- 2 April 2027",
+   "tarikh_mula": "2027-03-29",
+   "tajuk": "سورة الشرح",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "5 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "6 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 7",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 13,
+   "tarikh_teks": "5-9 April 2027",
+   "tarikh_mula": "2027-04-05",
+   "tajuk": "سورة الشرح",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 8",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-4 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-8 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 14,
+   "tarikh_teks": "12-16 April 2027",
+   "tarikh_mula": "2027-04-12",
+   "tajuk": "سورة الضحى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1-2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 3",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "4 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 15,
+   "tarikh_teks": "19-23 April 2027",
+   "tarikh_mula": "2027-04-19",
+   "tajuk": "سورة الضحى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "5 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "6 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 7",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 16,
+   "tarikh_teks": "26-30 April 2027",
+   "tarikh_mula": "2027-04-26",
+   "tajuk": "سورة الضحى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "8 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "9 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "10 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 17,
+   "tarikh_teks": "3-7 Mei 2027",
+   "tarikh_mula": "2027-05-03",
+   "tajuk": "سورة الضحى",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "11 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-5 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-11 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 18,
+   "tarikh_teks": "10-14 Mei 2027",
+   "tarikh_mula": "2027-05-10",
+   "tajuk": "اوجين فرتغهن سيسي اكادميك",
+   "sesi": [
+    {
+     "minit": "اوجين فرتغهن سيسي اكادميك",
+     "tajuk_kecil": "اوجين فرتغهن سيسي اكادميك",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 19,
+   "tarikh_teks": "17-21 Mei 2027",
+   "tarikh_mula": "2027-05-17",
+   "tajuk": "خوتي عيدالاضحى (17-19.5.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي عيدالاضحى (17-19.5.2027)",
+     "tajuk_kecil": "خوتي عيدالاضحى (17-19.5.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي هاري ويسك (20-21.5.2027)",
+     "tajuk_kecil": "خوتي هاري ويسك (20-21.5.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "3 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 20,
+   "tarikh_teks": "7-11 Jun 2027",
+   "tarikh_mula": "2027-06-07",
+   "tajuk": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+     "tajuk_kecil": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "4 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "5 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "6 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 21,
+   "tarikh_teks": "14-18 Jun 2027",
+   "tarikh_mula": "2027-06-14",
+   "tajuk": "سورة الليل",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "7 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "8 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "9 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 22,
+   "tarikh_teks": "21-25 Jun 2027",
+   "tarikh_mula": "2027-06-21",
+   "tajuk": "سورة الليل",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "11 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "12 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 23,
+   "tarikh_teks": "28 Jun- 2 Julai 2027",
+   "tarikh_mula": "2027-06-28",
+   "tajuk": "سورة الليل",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "13 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "14-15 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "16-17 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 24,
+   "tarikh_teks": "5-9 Julai 2027",
+   "tarikh_mula": "2027-07-05",
+   "tajuk": "سورة الليل",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "18-19 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "20-21 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-5 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 25,
+   "tarikh_teks": "12-16 Julai 2027",
+   "tarikh_mula": "2027-07-12",
+   "tajuk": "سورة الليل",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-15 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "211- اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 26,
+   "tarikh_teks": "19-23 Julai 2027",
+   "tarikh_mula": "2027-07-19",
+   "tajuk": "سورة الشمس",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 1-2",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اية 3-4",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "5-6 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 27,
+   "tarikh_teks": "26-30 Julai 2027",
+   "tarikh_mula": "2027-07-26",
+   "tajuk": "سورة الشمس",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "7 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "8 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "9 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 28,
+   "tarikh_teks": "2-6 Ogos 2027",
+   "tarikh_mula": "2027-08-02",
+   "tajuk": "سورة الشمس",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "11 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "12 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 29,
+   "tarikh_teks": "9-13 Ogos 2027",
+   "tarikh_mula": "2027-08-09",
+   "tajuk": "سورة الشمس",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "13 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "14 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "15 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 30,
+   "tarikh_teks": "16-20 Ogos 2027",
+   "tarikh_mula": "2027-08-16",
+   "tajuk": "سورة الشمس",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-5 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-15 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 31,
+   "tarikh_teks": "23-27 Ogos 2027",
+   "tarikh_mula": "2027-08-23",
+   "tajuk": "سورة البلد",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "1-2 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "3-4 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "5-6 اية",
+     "kurikulum": ""
+    }
+   ],
+   "catatan": "Nombor minggu dan tarikh tiada dalam dokumen asal; diisi mengikut turutan."
+  },
+  {
+   "minggu": 32,
+   "tarikh_teks": "6-10 Sept 2027",
+   "tarikh_mula": "2027-09-06",
+   "tajuk": "سورة البلد",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 7-8 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 9-10 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 11-12 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 33,
+   "tarikh_teks": "13-17 Sept 2027",
+   "tarikh_mula": "2027-09-13",
+   "tajuk": "سورة البلد",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 13-14 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 15 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 16 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي هاري ماليسيا (16.9.2027)",
+     "tajuk_kecil": "خوتي هاري ماليسيا (16.9.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 34,
+   "tarikh_teks": "20 – 24 Sept 2027",
+   "tarikh_mula": "2027-09-20",
+   "tajuk": "سورة البلد",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 17 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 18 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 13-14 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 35,
+   "tarikh_teks": "27 Sept - 1 Okt 2027",
+   "tarikh_mula": "2027-09-27",
+   "tajuk": "سورة البلد",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 20 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 1-5 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 1-10 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 36,
+   "tarikh_teks": "4-8 Okt 2027",
+   "tarikh_mula": "2027-10-04",
+   "tajuk": "سورة البلد",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 1-15 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 1-20 اية",
+     "kurikulum": ""
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "30 / 1-20 اية",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 37,
+   "tarikh_teks": "11-15 Oktober 2027",
+   "tarikh_mula": "2027-10-11",
+   "tajuk": "اوجين اخير سيسي اكادميك",
+   "sesi": [
+    {
+     "minit": "اوجين اخير سيسي اكادميك",
+     "tajuk_kecil": "اوجين اخير سيسي اكادميك",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 38,
+   "tarikh_teks": "18-22 Oktober 2027",
+   "tarikh_mula": "2027-10-18",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** برايـمان كفد رسول اللَّــه ** طاعت كفد رسول اللَّـه",
+     "tajuk_kecil": "** برايـمان كفد رسول اللَّــه ** طاعت كفد رسول اللَّـه",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 39,
+   "tarikh_teks": "25-29 Oktober 2027",
+   "tarikh_mula": "2027-10-25",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** نبي محمد خاتـم الأنبياء ** صيفت اللَّه يغ واجب دان مستحيل",
+     "tajuk_kecil": "** نبي محمد خاتـم الأنبياء ** صيفت اللَّه يغ واجب دان مستحيل",
+     "kurikulum": ""
+    },
+    {
+     "minit": "خوتي ديفاؤالي (27-29.10.2027)",
+     "tajuk_kecil": "خوتي ديفاؤالي (27-29.10.2027)",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 40,
+   "tarikh_teks": "1-5 November 2027",
+   "tarikh_mula": "2027-11-01",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** تيمم ** اذان دان إقامة",
+     "tajuk_kecil": "** تيمم ** اذان دان إقامة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 41,
+   "tarikh_teks": "8-12 November 2027",
+   "tarikh_mula": "2027-11-08",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** صلاة فرض ** صلاة برجـماعة",
+     "tajuk_kecil": "** صلاة فرض ** صلاة برجـماعة",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 42,
+   "tarikh_teks": "15-19 November 2027",
+   "tarikh_mula": "2027-11-15",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** ادب منـزيارهي اورغ ساكيت دان راكن ** برخاكف بنر",
+     "tajuk_kecil": "** ادب منـزيارهي اورغ ساكيت دان راكن ** برخاكف بنر",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 43,
+   "tarikh_teks": "22-26 November 2027",
+   "tarikh_mula": "2027-11-22",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** صبر ** برانـي",
+     "tajuk_kecil": "** صبر ** برانـي",
+     "kurikulum": ""
+    }
+   ]
+  },
+  {
+   "minggu": 44,
+   "tarikh_teks": "29 Nov- 3Dis 2027",
+   "tarikh_mula": "2027-11-29",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** منفتـي جنجي ** مالو ** فمعاف",
+     "tajuk_kecil": "** منفتـي جنجي ** مالو ** فمعاف",
+     "kurikulum": ""
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "teks": "خوتي فغضل فرتام (5 -14 Mac 2027)"
+  },
+  {
+   "teks": "خوتي فرتغهن تاهون (22 Mei- 6 Jun 2027)"
+  },
+  {
+   "teks": "خوتي فغضل كدوا (28 Ogos- 5 Sept 2027)"
+  },
+  {
+   "teks": "خوتي إخير فرسكولهن (4 -31 Disember 2027)"
+  }
+ ]
+}
