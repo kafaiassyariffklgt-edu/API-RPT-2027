@@ -1,0 +1,1513 @@
+{
+ "subjek": "jawi",
+ "tahun": 2,
+ "sumber": "RPT_2027 JAWI_2_.docx",
+ "minggu": [
+  {
+   "minggu": 1,
+   "tarikh_teks": "4-8 Jan 2027",
+   "tarikh_mula": "2027-01-04",
+   "tajuk": "سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ب",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ت",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ج",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن خ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن د",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ر",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 2,
+   "tarikh_teks": "11-15 Jan 2027",
+   "tarikh_mula": "2027-01-11",
+   "tajuk": "سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن س",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن غ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ف",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ك",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ض",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ل",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 3,
+   "tarikh_teks": "18-22 Jan 2027",
+   "tarikh_mula": "2027-01-18",
+   "tajuk": "سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن م",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ن",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن و",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ؤ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ه",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ي",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "خوتـي هاري تايفوسم (22.1.2027)",
+     "tajuk_kecil": "خوتـي هاري تايفوسم (22.1.2027)",
+     "kurikulum": "خوتـي هاري تايفوسم (22.1.2027)"
+    }
+   ]
+  },
+  {
+   "minggu": 4,
+   "tarikh_teks": "25-29 Jan 2027",
+   "tarikh_mula": "2027-01-25",
+   "tajuk": "سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ب ت ج خ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ب ت ج خ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن د ر س غ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ف ك ض ت",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن م ن و ؤ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ه ي",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 5,
+   "tarikh_teks": "1-5 Feb 2027",
+   "tarikh_mula": "2027-02-01",
+   "tajuk": "سوكو كات ترتوتوف فولا ؤوكل \"i\" دان \"e\" \"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ب",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ت",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ج",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن خ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن د",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "جاويكن",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "خوتـي تاهون بارو خينا (5.2.2027)",
+     "tajuk_kecil": "خوتـي تاهون بارو خينا (5.2.2027)",
+     "kurikulum": "خوتـي تاهون بارو خينا (5.2.2027)"
+    }
+   ]
+  },
+  {
+   "minggu": 6,
+   "tarikh_teks": "8-12 Feb 2027",
+   "tarikh_mula": "2027-02-08",
+   "tajuk": "خوتـي تـمبهن تاهون بارو خينا (8-12.2.2027)",
+   "sesi": [
+    {
+     "minit": "خوتـي تـمبهن تاهون بارو خينا (8-12.2.2027)",
+     "tajuk_kecil": "خوتـي تـمبهن تاهون بارو خينا (8-12.2.2027)",
+     "kurikulum": "خوتـي تـمبهن تاهون بارو خينا (8-12.2.2027)"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ر",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن س",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن غ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ف",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ك",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "جاويكن",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 7,
+   "tarikh_teks": "15-19 Feb 2027",
+   "tarikh_mula": "2027-02-15",
+   "tajuk": "سوكو كات ترتوتوف فولا ؤوكل \"i\" دان \"e\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ض",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ل",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن م",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ن",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن و",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ي",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 8,
+   "tarikh_teks": "22-26 Feb 2027",
+   "tarikh_mula": "2027-02-22",
+   "tajuk": "خوتـي نزول القرءان (24.2.2027)",
+   "sesi": [
+    {
+     "minit": "خوتـي نزول القرءان (24.2.2027)",
+     "tajuk_kecil": "خوتـي نزول القرءان (24.2.2027)",
+     "kurikulum": "خوتـي نزول القرءان (24.2.2027)"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن ڽ",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ب ت ج خ د",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ب ت ج خ د",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ر س غ ف ك",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن ض ل م ن",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي كونسونن و ي ڽ",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 9,
+   "tarikh_teks": "1-4 Mac 2027",
+   "tarikh_mula": "2027-03-01",
+   "tajuk": "ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ia\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 10,
+   "tarikh_teks": "15-19 Mac 2027",
+   "tarikh_mula": "2027-03-15",
+   "tajuk": "ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"iu\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"iu\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"iu\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"iu\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"iu\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"iu\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 11,
+   "tarikh_teks": "22-26 Mac 2027",
+   "tarikh_mula": "2027-03-22",
+   "tajuk": "ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ua\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ua\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ua\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ua\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ua\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ua\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 12,
+   "tarikh_teks": "29 Mac- 2 April 2027",
+   "tarikh_mula": "2027-03-29",
+   "tajuk": "ؤوكل برضانديغ دغن همزة \"ui\" \"au\" \"ai\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ دغن همزة \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ دغن همزة \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ دغن همزة \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ دغن همزة \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ دغن همزة \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ دغن همزة \"ai\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 13,
+   "tarikh_teks": "5-9 April 2027",
+   "tarikh_mula": "2027-04-05",
+   "tajuk": "ؤوكل برضانديغ دغن همزة \"ui\" \"au\" \"ai\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"au\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"au\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"au\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"au\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"au\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"au\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 14,
+   "tarikh_teks": "12-16 April 2027",
+   "tarikh_mula": "2027-04-12",
+   "tajuk": "ؤوكل برضانديغ دغن همزة \"ui\" \"au\" \"ai\"",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ui\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ui\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ui\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ui\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ui\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ؤوكل برضانديغ \"ui\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 15,
+   "tarikh_teks": "19-23 April 2027",
+   "tarikh_mula": "2027-04-19",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي سوكو كات ترتوتوف فولا ؤوكل \"u\" دانo\" \"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي سوكو كات ترتوتوف فولا ؤوكل \"i\" دان \"e\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي سوكو كات ترتوتوف فولا ؤوكل \"i\" دان \"e\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي سوكو كات ترتوتوف فولا ؤوكل \"i\" دان \"e\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 16,
+   "tarikh_teks": "26-30 April 2027",
+   "tarikh_mula": "2027-04-26",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ \"ua\" \"iu\" \"ia\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 17,
+   "tarikh_teks": "3-7 Mei 2027",
+   "tarikh_mula": "2027-05-03",
+   "tajuk": "اولغ كاجي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ دغن همزة\"ui\" \"au\" \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ دغن همزة\"ui\" \"au\" \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ دغن همزة\"ui\" \"au\" \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ دغن همزة\"ui\" \"au\" \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ دغن همزة\"ui\" \"au\" \"ai\"",
+     "kurikulum": "جاءيس"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "اولغ كاجي ؤوكل برضانديغ دغن همزة\"ui\" \"au\" \"ai\"",
+     "kurikulum": "جاءيس"
+    }
+   ]
+  },
+  {
+   "minggu": 18,
+   "tarikh_teks": "10-14 Mei 2027",
+   "tarikh_mula": "2027-05-10",
+   "tajuk": "اوجين فرتغهن سيسي اكادميك",
+   "sesi": [
+    {
+     "minit": "اوجين فرتغهن سيسي اكادميك",
+     "tajuk_kecil": "اوجين فرتغهن سيسي اكادميك",
+     "kurikulum": "اوجين فرتغهن سيسي اكادميك"
+    }
+   ]
+  },
+  {
+   "minggu": 19,
+   "tarikh_teks": "17-21 Mei 2027",
+   "tarikh_mula": "2027-05-17",
+   "tajuk": "خوتي عيدالاضحى (17-19.5.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي عيدالاضحى (17-19.5.2027)",
+     "tajuk_kecil": "خوتي عيدالاضحى (17-19.5.2027)",
+     "kurikulum": "خوتي عيدالاضحى (17-19.5.2027)"
+    },
+    {
+     "minit": "خوتي هاري ويسك (20-21.5.2027)",
+     "tajuk_kecil": "خوتي هاري ويسك (20-21.5.2027)",
+     "kurikulum": "خوتي هاري ويسك (20-21.5.2027)"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 20,
+   "tarikh_teks": "7-11 Jun 2027",
+   "tarikh_mula": "2027-06-07",
+   "tajuk": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+   "sesi": [
+    {
+     "minit": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+     "tajuk_kecil": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)",
+     "kurikulum": "خوتي هاري كفوتراءن يغ دفرتوان اضوغ (7.6.2027)"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن برضابوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن برضابوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن برضابوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن برضابوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن برضابوغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كونسونن برضابوغ",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 21,
+   "tarikh_teks": "14-18 Jun 2027",
+   "tarikh_mula": "2027-06-14",
+   "tajuk": "قاعده فنومبورن دان كدودوقن همزة دالـم توليسن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 22,
+   "tarikh_teks": "21-25 Jun 2027",
+   "tarikh_mula": "2027-06-21",
+   "tajuk": "قاعده فنومبورن دان كدودوقن همزة دالـم توليسن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء ستارا / سلاري )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء ستارا / سلاري )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء ستارا / سلاري )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء ستارا / سلاري )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء ستارا / سلاري )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء ستارا / سلاري )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 23,
+   "tarikh_teks": "28 Jun- 2 Julai 2027",
+   "tarikh_mula": "2027-06-28",
+   "tajuk": "قاعده فنومبورن دان كدودوقن همزة دالـم توليسن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 24,
+   "tarikh_teks": "5-9 Julai 2027",
+   "tarikh_mula": "2027-07-05",
+   "tajuk": "قاعده فنومبورن دان كدودوقن همزة دالـم توليسن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف)",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف)",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف)",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف)",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف)",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف)",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 25,
+   "tarikh_teks": "12-16 Julai 2027",
+   "tarikh_mula": "2027-07-12",
+   "tajuk": "قاعده فنومبورن دان كدودوقن همزة دالـم توليسن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 26,
+   "tarikh_teks": "19-23 Julai 2027",
+   "tarikh_mula": "2027-07-19",
+   "tajuk": "قاعده فنومبورن دان كدودوقن همزة دالـم توليسن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ديفتوغ / كونسونن برضانديغ",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "قاعده فنومبورن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ستارا /سلاري )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دباوه اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( دأتس اليف )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "كدودوقن همزة ( ء برومه ئ )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 27,
+   "tarikh_teks": "26-30 Julai 2027",
+   "tarikh_mula": "2027-07-26",
+   "tajuk": "مـمباخ دان منوليس فراسا، ايات توغضل دان ايات مـجموع دالـم ايـجاءن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن ساتو سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن ساتو سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن ساتو سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن ساتو سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن ساتو سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن ساتو سوكو كات",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 28,
+   "tarikh_teks": "2-6 Ogos 2027",
+   "tarikh_mula": "2027-08-02",
+   "tajuk": "مـمباخ دان منوليس فراسا، ايات توغضل دان ايات مـجموع دالـم ايـجاءن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن دوا سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن دوا سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن دوا سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن دوا سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن دوا سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن دوا سوكو كات",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 29,
+   "tarikh_teks": "9-13 Ogos 2027",
+   "tarikh_mula": "2027-08-09",
+   "tajuk": "مـمباخ دان منوليس فراسا، ايات توغضل دان ايات مـجموع دالـم ايـجاءن جاوي",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن تيض سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن تيض سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن تيض سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن تيض سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن تيض سوكو كات",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "فركاتاءن تيض سوكو كات",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 30,
+   "tarikh_teks": "16-20 Ogos 2027",
+   "tarikh_mula": "2027-08-16",
+   "tajuk": "مـمباخ فراسا دان منوليس ايات جاوي يغ مغاندوغي فركاتاءن برايـمبوهن",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( س )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( ك )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( د )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( بر )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( تر )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( فر )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 31,
+   "tarikh_teks": "23-27 Ogos 2027",
+   "tarikh_mula": "2027-08-23",
+   "tajuk": "مـمباخ فراسا دان منوليس ايات جاوي يغ مغاندوغي فركاتاءن برايـمبوهن",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( م )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( مم )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( من )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( مغ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( مث )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( ف )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 32,
+   "tarikh_teks": "6-10 Sept 2027",
+   "tarikh_mula": "2027-09-06",
+   "tajuk": "مـمباخ فراسا دان منوليس ايات جاوي يغ مغاندوغي فركاتاءن برايـمبوهن",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( فم )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( فن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( فغ )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن ( فث )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اولن",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 33,
+   "tarikh_teks": "13-17 Sept 2027",
+   "tarikh_mula": "2027-09-13",
+   "tajuk": "مـمباخ فراسا دان منوليس ايات جاوي يغ مغاندوغي فركاتاءن برايـمبوهن",
+   "sesi": [
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( + KVKن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( ي + ن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( و + ان )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( + auان )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( + KT5ءن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( + KT12 ءن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "خوتي هاري ماليسيا (16.9.2027)",
+     "tajuk_kecil": "خوتي هاري ماليسيا (16.9.2027)",
+     "kurikulum": "خوتي هاري ماليسيا (16.9.2027)"
+    }
+   ]
+  },
+  {
+   "minggu": 34,
+   "tarikh_teks": "20-24 Sept 2027",
+   "tarikh_mula": "2027-09-20",
+   "tajuk": "مـمباخ فراسا دان منوليس ايات جاوي يغ مغاندوغي فركاتاءن برايـمبوهن",
+   "sesi": [
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( + KT12 ءن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن( + KVKي )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( ءي )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( ءي )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 35,
+   "tarikh_teks": "27 Sept- 1 Okt 2027",
+   "tarikh_mula": "2027-09-27",
+   "tajuk": "مـمباخ فراسا دان منوليس ايات جاوي يغ مغاندوغي فركاتاءن برايـمبوهن",
+   "sesi": [
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اولن ( س ك د )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اولن ( بر تر فر )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اولن ( م مم من مغ مث )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اولن ( ف فم فن فغ فث )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( ن ان ءن )",
+     "kurikulum": "*جاکيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "ايـمبوهن اخيرن ( ي ءي )",
+     "kurikulum": "*جاکيم"
+    }
+   ]
+  },
+  {
+   "minggu": 36,
+   "tarikh_teks": "4-8 Okt 2027",
+   "tarikh_mula": "2027-10-04",
+   "tajuk": "اولغ كاجي فلاجرن",
+   "sesi": [
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "اولغ كاجي",
+     "kurikulum": "جاءيس/جاكيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "اولغ كاجي",
+     "kurikulum": "جاءيس/جاكيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "اولغ كاجي",
+     "kurikulum": "جاءيس/جاكيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "اولغ كاجي",
+     "kurikulum": "جاءيس/جاكيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "اولغ كاجي",
+     "kurikulum": "جاءيس/جاكيم"
+    },
+    {
+     "minit": "6 30",
+     "tajuk_kecil": "اولغ كاجي",
+     "kurikulum": "جاءيس/جاكيم"
+    }
+   ]
+  },
+  {
+   "minggu": 37,
+   "tarikh_teks": "11-15 Oktober 2027",
+   "tarikh_mula": "2027-10-11",
+   "tajuk": "اوجين اخير سيسي اكادميك",
+   "sesi": [
+    {
+     "minit": "اوجين اخير سيسي اكادميك",
+     "tajuk_kecil": "اوجين اخير سيسي اكادميك",
+     "kurikulum": "اوجين اخير سيسي اكادميك"
+    }
+   ]
+  },
+  {
+   "minggu": 38,
+   "tarikh_teks": "18-22 Oktober 2027",
+   "tarikh_mula": "2027-10-18",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** صيفت٢ الله يغ واجب دان مستحيل",
+     "tajuk_kecil": "** صيفت٢ الله يغ واجب دان مستحيل",
+     "kurikulum": "** صيفت٢ الله يغ واجب دان مستحيل"
+    }
+   ]
+  },
+  {
+   "minggu": 39,
+   "tarikh_teks": "25-29 Oktober 2027",
+   "tarikh_mula": "2027-10-25",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** برايـمان كفد ملائكة ** برايـمان كفد كتاب",
+     "tajuk_kecil": "** برايـمان كفد ملائكة ** برايـمان كفد كتاب",
+     "kurikulum": "** برايـمان كفد ملائكة ** برايـمان كفد كتاب"
+    },
+    {
+     "minit": "خوتي ديفاؤالي (27-29.10.2027)",
+     "tajuk_kecil": "خوتي ديفاؤالي (27-29.10.2027)",
+     "kurikulum": "خوتي ديفاؤالي (27-29.10.2027)"
+    }
+   ]
+  },
+  {
+   "minggu": 40,
+   "tarikh_teks": "1-5 November 2027",
+   "tarikh_mula": "2027-11-01",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** نـجيس ** حدث",
+     "tajuk_kecil": "** نـجيس ** حدث",
+     "kurikulum": "** نـجيس ** حدث"
+    }
+   ]
+  },
+  {
+   "minggu": 41,
+   "tarikh_teks": "8-12 November 2027",
+   "tarikh_mula": "2027-11-08",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** مندي واجب ** مندي٢ سنة",
+     "tajuk_kecil": "** مندي واجب ** مندي٢ سنة",
+     "kurikulum": "** مندي واجب ** مندي٢ سنة"
+    }
+   ]
+  },
+  {
+   "minggu": 42,
+   "tarikh_teks": "15-19 November 2027",
+   "tarikh_mula": "2027-11-15",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** ادب ماكن دان مينوم ** ادب تيدور",
+     "tajuk_kecil": "** ادب ماكن دان مينوم ** ادب تيدور",
+     "kurikulum": "** ادب ماكن دان مينوم ** ادب تيدور"
+    }
+   ]
+  },
+  {
+   "minggu": 43,
+   "tarikh_teks": "22-26 November 2027",
+   "tarikh_mula": "2027-11-22",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** ادب بركندراءن ** ادب دمسجد",
+     "tajuk_kecil": "** ادب بركندراءن ** ادب دمسجد",
+     "kurikulum": "** ادب بركندراءن ** ادب دمسجد"
+    }
+   ]
+  },
+  {
+   "minggu": 44,
+   "tarikh_teks": "29 Nov- 3Dis 2027",
+   "tarikh_mula": "2027-11-29",
+   "tajuk": "فمنتفن عملي فرض عين (فافا)",
+   "sesi": [
+    {
+     "minit": "** ادب بلاجر ** ادب دغن مصحف القرءان ** ادب مـمليهارا هرتا بندا عوام",
+     "tajuk_kecil": "** ادب بلاجر ** ادب دغن مصحف القرءان ** ادب مـمليهارا هرتا بندا عوام",
+     "kurikulum": "** ادب بلاجر ** ادب دغن مصحف القرءان ** ادب مـمليهارا هرتا بندا عوام"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "teks": "خوتـي فغضل فرتام (5 -14 Mac 2027)"
+  },
+  {
+   "teks": "خوتي فرتغهن تاهون (22 Mei- 6 Jun 2027)"
+  },
+  {
+   "teks": "خوتي فغضل كدوا (28 Ogos- 5 Sept 2027)"
+  },
+  {
+   "teks": "خوتي اخير فرسكولهن (4 -31 Disember 2027)"
+  }
+ ]
+}
