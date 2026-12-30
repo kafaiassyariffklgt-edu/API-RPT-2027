@@ -1,0 +1,316 @@
+{
+ "subjek": "feqah",
+ "tahun": 5,
+ "status": "belum_diisi",
+ "minggu": [
+  {
+   "minggu": 1,
+   "tarikh_teks": "4-8 Jan 2027",
+   "tarikh_mula": "2027-01-04",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 2,
+   "tarikh_teks": "11-15 Jan 2027",
+   "tarikh_mula": "2027-01-11",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 3,
+   "tarikh_teks": "18-22 Jan 2027",
+   "tarikh_mula": "2027-01-18",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 4,
+   "tarikh_teks": "25-29 Jan 2027",
+   "tarikh_mula": "2027-01-25",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 5,
+   "tarikh_teks": "1-5 Feb 2027",
+   "tarikh_mula": "2027-02-01",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 6,
+   "tarikh_teks": "8-12 Feb 2027",
+   "tarikh_mula": "2027-02-08",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 7,
+   "tarikh_teks": "15-19 Feb 2027",
+   "tarikh_mula": "2027-02-15",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 8,
+   "tarikh_teks": "22-26 Feb 2027",
+   "tarikh_mula": "2027-02-22",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 9,
+   "tarikh_teks": "1-4 Mac 2027",
+   "tarikh_mula": "2027-03-01",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 10,
+   "tarikh_teks": "15-19 Mac 2027",
+   "tarikh_mula": "2027-03-15",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 11,
+   "tarikh_teks": "22-26 Mac 2027",
+   "tarikh_mula": "2027-03-22",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 12,
+   "tarikh_teks": "29 Mac- 2 April 2027",
+   "tarikh_mula": "2027-03-29",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 13,
+   "tarikh_teks": "5-9 April 2027",
+   "tarikh_mula": "2027-04-05",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 14,
+   "tarikh_teks": "12-16 April 2027",
+   "tarikh_mula": "2027-04-12",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 15,
+   "tarikh_teks": "19-23 April 2027",
+   "tarikh_mula": "2027-04-19",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 16,
+   "tarikh_teks": "26-30 April 2027",
+   "tarikh_mula": "2027-04-26",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 17,
+   "tarikh_teks": "3-7 Mei 2027",
+   "tarikh_mula": "2027-05-03",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 18,
+   "tarikh_teks": "10-14 Mei 2027",
+   "tarikh_mula": "2027-05-10",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 19,
+   "tarikh_teks": "17-21 Mei 2027",
+   "tarikh_mula": "2027-05-17",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 20,
+   "tarikh_teks": "7-11 Jun 2027",
+   "tarikh_mula": "2027-06-07",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 21,
+   "tarikh_teks": "14-18 Jun 2027",
+   "tarikh_mula": "2027-06-14",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 22,
+   "tarikh_teks": "21-25 Jun 2027",
+   "tarikh_mula": "2027-06-21",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 23,
+   "tarikh_teks": "28 Jun- 2 Julai 2027",
+   "tarikh_mula": "2027-06-28",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 24,
+   "tarikh_teks": "5-9 Julai 2027",
+   "tarikh_mula": "2027-07-05",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 25,
+   "tarikh_teks": "12-16 Julai 2027",
+   "tarikh_mula": "2027-07-12",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 26,
+   "tarikh_teks": "19-23 Julai 2027",
+   "tarikh_mula": "2027-07-19",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 27,
+   "tarikh_teks": "26-30 Julai 2027",
+   "tarikh_mula": "2027-07-26",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 28,
+   "tarikh_teks": "2-6 Ogos 2027",
+   "tarikh_mula": "2027-08-02",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 29,
+   "tarikh_teks": "9-13 Ogos 2027",
+   "tarikh_mula": "2027-08-09",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 30,
+   "tarikh_teks": "16-20 Ogos 2027",
+   "tarikh_mula": "2027-08-16",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 31,
+   "tarikh_teks": "23-27 Ogos 2027",
+   "tarikh_mula": "2027-08-23",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 32,
+   "tarikh_teks": "6-10 Sept 2027",
+   "tarikh_mula": "2027-09-06",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 33,
+   "tarikh_teks": "13-17 Sept 2027",
+   "tarikh_mula": "2027-09-13",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 34,
+   "tarikh_teks": "20 – 24 Sept 2027",
+   "tarikh_mula": "2027-09-20",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 35,
+   "tarikh_teks": "27 Sept - 1 Okt 2027",
+   "tarikh_mula": "2027-09-27",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 36,
+   "tarikh_teks": "4-8 Okt 2027",
+   "tarikh_mula": "2027-10-04",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 37,
+   "tarikh_teks": "11-15 Oktober 2027",
+   "tarikh_mula": "2027-10-11",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 38,
+   "tarikh_teks": "18-22 Oktober 2027",
+   "tarikh_mula": "2027-10-18",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 39,
+   "tarikh_teks": "25-29 Oktober 2027",
+   "tarikh_mula": "2027-10-25",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 40,
+   "tarikh_teks": "1-5 November 2027",
+   "tarikh_mula": "2027-11-01",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 41,
+   "tarikh_teks": "8-12 November 2027",
+   "tarikh_mula": "2027-11-08",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 42,
+   "tarikh_teks": "15-19 November 2027",
+   "tarikh_mula": "2027-11-15",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 43,
+   "tarikh_teks": "22-26 November 2027",
+   "tarikh_mula": "2027-11-22",
+   "tajuk": "",
+   "sesi": []
+  },
+  {
+   "minggu": 44,
+   "tarikh_teks": "29 Nov- 3Dis 2027",
+   "tarikh_mula": "2027-11-29",
+   "tajuk": "",
+   "sesi": []
+  }
+ ],
+ "nota": []
+}
